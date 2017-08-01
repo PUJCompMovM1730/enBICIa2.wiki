@@ -34,7 +34,7 @@ Welcome to the enBICIa2 wiki!
   </tr>
   <tr>
     <td>Juan Pablo Rodriguez</td>
-    <td>Estudiante de ingeniería de sistemas de 8 semestre.
+    <td>Estudiante de ingeniería de sistemas de 8 semestre. <br>
       Conocimientos en Java EE, java, PHP, C++, Python y SQL. <br>
       Realizando énfasis en construcción de software. <br>
       Participante en competencias de programación. <br>
