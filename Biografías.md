@@ -1,4 +1,5 @@
-## Bienvenido a continuación encontrarás al grupo de trabajo que compone Breaking Apps
+![](https://github.com/PUJCompMovM1730/enBICIa2/blob/master/Images/logo.png)
+# Bienvenido a continuación encontrarás al grupo de trabajo que compone Breaking Apps
 
 ![Breaking Apps](https://github.com/PUJCompMovM1730/enBICIa2/blob/master/Images/IMG_1161.JPG)
 
