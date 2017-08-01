@@ -1,6 +1,6 @@
-Welcome to the enBICIa2 wiki!
+## Bienvenido a continuación encontrarás al grupo de trabajo que compone Breaking Apps
 
-![Breaking Apps](https://github.com/PUJCompMovM1730/enBICIa2/blob/master/IMG_1161.JPG?raw=true)
+![Breaking Apps](https://github.com/PUJCompMovM1730/enBICIa2/blob/master/Images/IMG_1161.JPG)
 
 
 <table style="width:100%">
