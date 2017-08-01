@@ -1,6 +1,3 @@
-Welcome to the enBICIa2 wiki!
-
-
 _** Esta es la página el grupo enBICIa2. A continuación encontrará los links más relevantes de nuestros avances de proyecto.**_
 
 [SECCIÓN BIOGRÁFICA](https://github.com/PUJCompMovM1730/enBICIa2/wiki/Breaking-Apps)
