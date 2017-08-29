@@ -1,6 +1,6 @@
 
 ![](https://github.com/PUJCompMovM1730/enBICIa2/blob/master/Images/enBICIa2.png)
-### Bienvenido a la página del grupo enBICIa2. A continuación encontrará los links más relevantes de nuestros avances de proyecto.
+## Bienvenido a la página del grupo enBICIa2. A continuación encontrará los links más relevantes de nuestros avances de proyecto.
 
 # [SECCIÓN BIOGRÁFICA](https://github.com/PUJCompMovM1730/enBICIa2/wiki/Biograf%C3%ADas)
 
