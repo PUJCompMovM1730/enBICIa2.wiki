@@ -9,3 +9,7 @@
 # [SECCIÓN ENTREGABLES](https://github.com/PUJCompMovM1730/enBICIa2/wiki/Entregables)
 
 ![](https://media.giphy.com/media/xTiTnAUgTbDrsUiHja/giphy.gif)
+
+# [SECCIÓN PROYECTOS](https://github.com/PUJCompMovM1730/enBICIa2/wiki/Proyecto1)
+
+![](https://media.giphy.com/media/Hu33N0Q2AROog/giphy.gif)
