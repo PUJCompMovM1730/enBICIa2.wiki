@@ -10,5 +10,5 @@
 ## [Ver carpeta](https://github.com/PUJCompMovM1730/enBICIa2/tree/master/Proyecto1/ENBICIA22)
 
 # Mockups
-## [Ver PDF](https://github.com/PUJCompMovM1730/enBICIa2/blob/master/Entregables/Semana%202/Mockups/Mockups%20v1.0.pdf)
 ## ![Mapa de navegación](https://github.com/PUJCompMovM1730/enBICIa2/blob/master/Entregables/Semana%202/Mockups/MapaNavegacion.png)
+## [Ver Mockups detalladamente](https://github.com/PUJCompMovM1730/enBICIa2/blob/master/Entregables/Semana%202/Mockups/Mockups%20v1.0.pdf)
