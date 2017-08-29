@@ -11,5 +11,3 @@
 
 # Mockups
 ## [Ver PDF](https://github.com/PUJCompMovM1730/enBICIa2/blob/master/Entregables/Semana%202/Mockups/Mockups%20v1.0.pdf)
-
-[Mockups](enBICIa2/Entregables/Semana 2/Mockups/Mockups v1.0.pdf)
