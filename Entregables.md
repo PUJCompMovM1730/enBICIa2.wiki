@@ -11,3 +11,4 @@
 
 # Mockups
 ## [Ver PDF](https://github.com/PUJCompMovM1730/enBICIa2/blob/master/Entregables/Semana%202/Mockups/Mockups%20v1.0.pdf)
+## [Ver Mapa de navegación](https://github.com/PUJCompMovM1730/enBICIa2/blob/master/Entregables/Semana%202/Mockups/MapaNavegacionV2.pdf)
