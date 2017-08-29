@@ -3,3 +3,6 @@
 
 # Diagrama de clases
 ![Clases](https://github.com/PUJCompMovM1730/enBICIa2/blob/master/Entregables/Semana%202/DiagramaClasesFinal.jpg)
+
+# Código fuente del proyecto
+[Ver carpeta](https://github.com/PUJCompMovM1730/enBICIa2/tree/master/Proyecto1/ENBICIA22)
