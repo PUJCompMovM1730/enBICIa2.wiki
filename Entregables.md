@@ -1,2 +1,5 @@
+# Diagrama de casos de uso
+![Casos de uso](https://github.com/PUJCompMovM1730/enBICIa2/blob/master/Entregables/Semana%202/DiagramaCasosUsoFinal.jpg)
+
 # Diagrama de clases
-![DiagramaClases](https://raw.githubusercontent.com/PUJCompMovM1730/enBICIa2/master/Entregables/Semana%202/DiagramaCasosUsoFinal.jpg)
+![Clases](https://github.com/PUJCompMovM1730/enBICIa2/blob/master/Entregables/Semana%202/DiagramaClasesFinal.jpg)
